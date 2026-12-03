@@ -1,6 +1,6 @@
 # Paola Aguirre Ruelas
 
-**Biomedical Researcher · Experimental & Computational Biology**  
+**Geneticist · Experimental & Computational Biology**  
 *Biological variability · Data quality · Reproducible research*
 
 [LinkedIn](https://www.linkedin.com/in/paola-aguirre-ruelas/) · [Selected publication](https://doi.org/10.1016/j.cub.2019.10.010)
@@ -48,14 +48,14 @@ Concha, C., *et al.* (2019). [Interplay between Developmental Flexibility and De
 
 **Academic Education**
 - **MSc in Biomedicine** — University of Alicante, Spain
-- **Professional Qualification in Genetics and Biotechnology** — Universidad Nacional Mayor de San Marcos, Peru
-- **BSc in Biology** — Universidad Nacional Mayor de San Marcos, Peru
+- **Professional Title: Biologist–Geneticist–Biotechnologist** — UNMSM
+- **BSc in Genetics and Biotechnology** — UNMSM
 
 **Professional Certifications**
 - **Machine Learning Specialization** — DeepLearning.AI / Coursera
 - **Google Data Analytics Professional Certificate** — Google
+- **Genomic Data Science Specialization** - Johns Hopkins University
 
 **Additional Academic Training**
-- Human and Medical Genetics — University of São Paulo
+- Human and Medical Genetics — Semester Exchange - University of São Paulo
 - Precision Medicine — University of Geneva
-- Genomic Technologies — Johns Hopkins University
